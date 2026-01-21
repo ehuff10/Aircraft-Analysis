@@ -1,0 +1,10 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files
+data/
+*.zip
+
+# OS junk
+.DS_Store
+
